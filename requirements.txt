@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+pydantic
+rich
+python-dotenv
+aiosqlite

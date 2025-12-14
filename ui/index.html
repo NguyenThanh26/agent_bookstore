@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Bookstore Agent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="header"> Bookstore Agent</div>
+
+  <div id="chat" class="chat"></div>
+
+  <div class="input-area">
+    <input id="user" placeholder="user_id (vd: u01)" style="max-width:150px;border-right:1px solid #ddd;">
+    <input id="msg" placeholder="Nhập câu hỏi..." onkeydown="if(event.key==='Enter') send()">
+    <button onclick="send()">Gửi</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
